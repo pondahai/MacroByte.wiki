@@ -9,5 +9,5 @@ blockly轉換的python版本是python3，我從print這個指令去判斷的
   
 5-5  
 今天為止已經完成數位輸出入腳、PWM腳的block設計   
-block完成後可立即上傳執行
-7688可以回傳即時訊息到blockly畫面上動態顯示  
+block完成後可立即上傳執行  
+執行時可以回傳即時訊息到blockly畫面上動態顯示  
