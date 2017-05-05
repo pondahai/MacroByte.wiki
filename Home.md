@@ -6,3 +6,8 @@ Welcome to the 7688duo_blockly wiki!
 這個demo展示blockly如何轉換成各種程式碼例如javascript python等  
 我們需要的是python  
 blockly轉換的python版本是python3，我從print這個指令去判斷的  
+  
+5-5  
+今天為止已經完成數位輸出入腳、PWM腳的block設計   
+block完成後可立即上傳執行
+7688可以回傳即時訊息到blockly畫面上動態顯示  
