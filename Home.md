@@ -1,5 +1,8 @@
 Welcome to the 7688duo_blockly wiki!  
 
+9-18
+1.websocket成功內含，作為pythonCode的標準輸出管道，在blockly主畫面下方顯示
+
 9-17  
 1.方塊整理一下分類  
 2.改名字為MacroByte  
